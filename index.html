@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="th">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Task Tracker สำหรับวัยรุ่น</title>
+        <!-- เชื่อมไฟล์ CSS -->
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <h1>Easy Task Tracker</h1>
+
+            <div class="input-section">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="วันนี้ต้องทำอะไรบ้าง?"
+                />
+                <button id="addTaskBtn">เพิ่มงาน</button>
+            </div>
+
+            <!-- กล่องสำหรับแสดงรายการ (เดี๋ยวเราจะเอา JS มาแทรกข้อมูลตรงนี้) -->
+            <ul id="taskList"></ul>
+        </div>
+
+        <!-- เชื่อมไฟล์ JavaScript ไว้ก่อนปิด body -->
+        <script src="script.js"></script>
+    </body>
+</html>
